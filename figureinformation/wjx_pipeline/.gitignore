@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Config (Secrets)
+config.env
+.env
+
+# Data directories (Local storage)
+data/
+downloads/
+output/
+
+# Logs
+*.log
+wjx_pipeline.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
