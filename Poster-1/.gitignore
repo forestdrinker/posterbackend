@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs / images (你的海报生成结果)
+outputs/
+raw_images/
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Logs
+*.log

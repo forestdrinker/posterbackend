@@ -1,0 +1,10 @@
+{
+  "API_URL": "https://api.apimart.ai/v1/images/generations",
+  "MODEL_CONFIG": {
+    "model": "gemini-3-pro-image-preview",
+    "size": "9:16",
+    "n": 1,
+    "resolution": "4K"
+  },
+  "API_KEY": "sk-Qouzgfzr4NDc6BRlg5KFIeSVnF5B6NWcfeHMpteJ3ssst6yx"
+}
