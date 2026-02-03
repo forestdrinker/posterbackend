@@ -1,0 +1,500 @@
+﻿[2026-01-29 17:00:02] INFO [video-text-service:172] - Starting Client Runner (Local Save Mode)...
+[2026-01-29 17:00:02] INFO [video-text-service:55] - Calling Coze Workflow: 7600609546826219570
+[2026-01-29 17:00:05] INFO [video-text-service:186] - Received raw data from Coze.
+DEBUG RAW DATA TYPE: <class 'dict'>
+DEBUG RAW DATA CONTENT: {'table_data': '[[[{"cellPosition":null,"link":"https://v.douyin.com/0CdXkbly4Yg/","text":"https://v.douyin.com/0CdXkbly4Yg/","type":"url"}],"无","文案内容","质检通过",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],[[{"cellPosition":null,"link":"https://v.douyin.com/0CdXkbly4Yg/","text":"https://v.douyin.com/0CdXkbly4Yg/","type":"url"}],"无","文案内容","质检通过",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],[[{"cellPosition":null,"link":"https:
+[2026-01-29 17:00:05] INFO [video-text-service:202] - Parsing raw string data...
+[2026-01-29 17:00:05] INFO [video-text-service:110] - Processing Video (Row 2): https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:00:05] INFO [video-text-service:29] - 开始下载视频: https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:00:11] INFO [video-text-service:57] - 视频下载完成: D:\Fengniao\feishudownload\video-text-service\temp\47312b54818646d7ae3fb4517dcf7aad.mp4
+[2026-01-29 17:00:11] INFO [video-text-service:75] - 开始转换视频为 mp3: D:\Fengniao\feishudownload\video-text-service\temp\47312b54818646d7ae3fb4517dcf7aad.mp4
+[2026-01-29 17:00:12] ERROR [video-text-service:92] - ffmpeg 转换失败: ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers
+
+  built with gcc 15.2.0 (Rev8, Built by MSYS2 project)
+
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libshaderc --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper
+
+  libavutil      60.  8.100 / 60.  8.100
+
+  libavcodec     62. 11.100 / 62. 11.100
+
+  libavformat    62.  3.100 / 62.  3.100
+
+  libavdevice    62.  1.100 / 62.  1.100
+
+  libavfilter    11.  4.100 / 11.  4.100
+
+  libswscale      9.  1.100 /  9.  1.100
+
+  libswresample   6.  1.100 /  6.  1.100
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 000001ce8d306040] Format mov,mp4,m4a,3gp,3g2,mj2 detected only with low score of 1, misdetection possible!
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 000001ce8d306040] moov atom not found
+
+[in#0 @ 000001ce8d305dc0] Error opening input: Invalid data found when processing input
+
+Error opening input file D:\Fengniao\feishudownload\video-text-service\temp\47312b54818646d7ae3fb4517dcf7aad.mp4.
+
+Error opening input files: Invalid data found when processing input
+
+
+[2026-01-29 17:00:12] INFO [video-text-service:104] - 清理临时文件: D:\Fengniao\feishudownload\video-text-service\temp\47312b54818646d7ae3fb4517dcf7aad.mp4
+[2026-01-29 17:00:12] ERROR [video-text-service:155] - Error processing item: ffmpeg error (see stderr output for detail)
+[2026-01-29 17:00:12] INFO [video-text-service:30] - Saved result to output_results.csv
+[2026-01-29 17:00:12] INFO [video-text-service:110] - Processing Video (Row 3): https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:00:12] INFO [video-text-service:29] - 开始下载视频: https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:00:18] INFO [video-text-service:57] - 视频下载完成: D:\Fengniao\feishudownload\video-text-service\temp\35040c216cff406786f25bf05a69c2e6.mp4
+[2026-01-29 17:00:18] INFO [video-text-service:75] - 开始转换视频为 mp3: D:\Fengniao\feishudownload\video-text-service\temp\35040c216cff406786f25bf05a69c2e6.mp4
+[2026-01-29 17:00:18] ERROR [video-text-service:92] - ffmpeg 转换失败: ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers
+
+  built with gcc 15.2.0 (Rev8, Built by MSYS2 project)
+
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libshaderc --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper
+
+  libavutil      60.  8.100 / 60.  8.100
+
+  libavcodec     62. 11.100 / 62. 11.100
+
+  libavformat    62.  3.100 / 62.  3.100
+
+  libavdevice    62.  1.100 / 62.  1.100
+
+  libavfilter    11.  4.100 / 11.  4.100
+
+  libswscale      9.  1.100 /  9.  1.100
+
+  libswresample   6.  1.100 /  6.  1.100
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 000001f66fe66040] Format mov,mp4,m4a,3gp,3g2,mj2 detected only with low score of 1, misdetection possible!
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 000001f66fe66040] moov atom not found
+
+[in#0 @ 000001f66fe65dc0] Error opening input: Invalid data found when processing input
+
+Error opening input file D:\Fengniao\feishudownload\video-text-service\temp\35040c216cff406786f25bf05a69c2e6.mp4.
+
+Error opening input files: Invalid data found when processing input
+
+
+[2026-01-29 17:00:18] INFO [video-text-service:104] - 清理临时文件: D:\Fengniao\feishudownload\video-text-service\temp\35040c216cff406786f25bf05a69c2e6.mp4
+[2026-01-29 17:00:18] ERROR [video-text-service:155] - Error processing item: ffmpeg error (see stderr output for detail)
+[2026-01-29 17:00:18] INFO [video-text-service:30] - Saved result to output_results.csv
+[2026-01-29 17:00:18] INFO [video-text-service:110] - Processing Video (Row 4): https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:00:18] INFO [video-text-service:29] - 开始下载视频: https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:00:25] INFO [video-text-service:57] - 视频下载完成: D:\Fengniao\feishudownload\video-text-service\temp\15d4ee930c68482eb57c58fea2261f57.mp4
+[2026-01-29 17:00:25] INFO [video-text-service:75] - 开始转换视频为 mp3: D:\Fengniao\feishudownload\video-text-service\temp\15d4ee930c68482eb57c58fea2261f57.mp4
+[2026-01-29 17:00:25] ERROR [video-text-service:92] - ffmpeg 转换失败: ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers
+
+  built with gcc 15.2.0 (Rev8, Built by MSYS2 project)
+
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libshaderc --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper
+
+  libavutil      60.  8.100 / 60.  8.100
+
+  libavcodec     62. 11.100 / 62. 11.100
+
+  libavformat    62.  3.100 / 62.  3.100
+
+  libavdevice    62.  1.100 / 62.  1.100
+
+  libavfilter    11.  4.100 / 11.  4.100
+
+  libswscale      9.  1.100 /  9.  1.100
+
+  libswresample   6.  1.100 /  6.  1.100
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 00000231edae6040] Format mov,mp4,m4a,3gp,3g2,mj2 detected only with low score of 1, misdetection possible!
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 00000231edae6040] moov atom not found
+
+[in#0 @ 00000231edae5dc0] Error opening input: Invalid data found when processing input
+
+Error opening input file D:\Fengniao\feishudownload\video-text-service\temp\15d4ee930c68482eb57c58fea2261f57.mp4.
+
+Error opening input files: Invalid data found when processing input
+
+
+[2026-01-29 17:00:25] INFO [video-text-service:104] - 清理临时文件: D:\Fengniao\feishudownload\video-text-service\temp\15d4ee930c68482eb57c58fea2261f57.mp4
+[2026-01-29 17:00:25] ERROR [video-text-service:155] - Error processing item: ffmpeg error (see stderr output for detail)
+[2026-01-29 17:00:25] INFO [video-text-service:30] - Saved result to output_results.csv
+[2026-01-29 17:00:25] INFO [video-text-service:110] - Processing Video (Row 5): https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:00:25] INFO [video-text-service:29] - 开始下载视频: https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:00:31] INFO [video-text-service:57] - 视频下载完成: D:\Fengniao\feishudownload\video-text-service\temp\4b122054b37e48968d54c633c4c1aade.mp4
+[2026-01-29 17:00:31] INFO [video-text-service:75] - 开始转换视频为 mp3: D:\Fengniao\feishudownload\video-text-service\temp\4b122054b37e48968d54c633c4c1aade.mp4
+[2026-01-29 17:00:31] ERROR [video-text-service:92] - ffmpeg 转换失败: ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers
+
+  built with gcc 15.2.0 (Rev8, Built by MSYS2 project)
+
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libshaderc --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper
+
+  libavutil      60.  8.100 / 60.  8.100
+
+  libavcodec     62. 11.100 / 62. 11.100
+
+  libavformat    62.  3.100 / 62.  3.100
+
+  libavdevice    62.  1.100 / 62.  1.100
+
+  libavfilter    11.  4.100 / 11.  4.100
+
+  libswscale      9.  1.100 /  9.  1.100
+
+  libswresample   6.  1.100 /  6.  1.100
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0000020190e36040] Format mov,mp4,m4a,3gp,3g2,mj2 detected only with low score of 1, misdetection possible!
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0000020190e36040] moov atom not found
+
+[in#0 @ 0000020190e35dc0] Error opening input: Invalid data found when processing input
+
+Error opening input file D:\Fengniao\feishudownload\video-text-service\temp\4b122054b37e48968d54c633c4c1aade.mp4.
+
+Error opening input files: Invalid data found when processing input
+
+
+[2026-01-29 17:00:31] INFO [video-text-service:104] - 清理临时文件: D:\Fengniao\feishudownload\video-text-service\temp\4b122054b37e48968d54c633c4c1aade.mp4
+[2026-01-29 17:00:31] ERROR [video-text-service:155] - Error processing item: ffmpeg error (see stderr output for detail)
+[2026-01-29 17:00:31] INFO [video-text-service:30] - Saved result to output_results.csv
+[2026-01-29 17:00:31] INFO [video-text-service:110] - Processing Video (Row 6): https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:00:31] INFO [video-text-service:29] - 开始下载视频: https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:00:37] INFO [video-text-service:57] - 视频下载完成: D:\Fengniao\feishudownload\video-text-service\temp\4bd6b314feab47f5b1b3c5c0d0223d33.mp4
+[2026-01-29 17:00:37] INFO [video-text-service:75] - 开始转换视频为 mp3: D:\Fengniao\feishudownload\video-text-service\temp\4bd6b314feab47f5b1b3c5c0d0223d33.mp4
+[2026-01-29 17:00:37] ERROR [video-text-service:92] - ffmpeg 转换失败: ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers
+
+  built with gcc 15.2.0 (Rev8, Built by MSYS2 project)
+
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libshaderc --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper
+
+  libavutil      60.  8.100 / 60.  8.100
+
+  libavcodec     62. 11.100 / 62. 11.100
+
+  libavformat    62.  3.100 / 62.  3.100
+
+  libavdevice    62.  1.100 / 62.  1.100
+
+  libavfilter    11.  4.100 / 11.  4.100
+
+  libswscale      9.  1.100 /  9.  1.100
+
+  libswresample   6.  1.100 /  6.  1.100
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 00000211f7226040] Format mov,mp4,m4a,3gp,3g2,mj2 detected only with low score of 1, misdetection possible!
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 00000211f7226040] moov atom not found
+
+[in#0 @ 00000211f7225dc0] Error opening input: Invalid data found when processing input
+
+Error opening input file D:\Fengniao\feishudownload\video-text-service\temp\4bd6b314feab47f5b1b3c5c0d0223d33.mp4.
+
+Error opening input files: Invalid data found when processing input
+
+
+[2026-01-29 17:00:37] INFO [video-text-service:104] - 清理临时文件: D:\Fengniao\feishudownload\video-text-service\temp\4bd6b314feab47f5b1b3c5c0d0223d33.mp4
+[2026-01-29 17:00:37] ERROR [video-text-service:155] - Error processing item: ffmpeg error (see stderr output for detail)
+[2026-01-29 17:00:37] INFO [video-text-service:30] - Saved result to output_results.csv
+[2026-01-29 17:00:37] INFO [video-text-service:110] - Processing Video (Row 7): https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:00:37] INFO [video-text-service:29] - 开始下载视频: https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:00:43] INFO [video-text-service:57] - 视频下载完成: D:\Fengniao\feishudownload\video-text-service\temp\a4b056ab1f91407a9bb40f7949ebd4aa.mp4
+[2026-01-29 17:00:43] INFO [video-text-service:75] - 开始转换视频为 mp3: D:\Fengniao\feishudownload\video-text-service\temp\a4b056ab1f91407a9bb40f7949ebd4aa.mp4
+[2026-01-29 17:00:43] ERROR [video-text-service:92] - ffmpeg 转换失败: ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers
+
+  built with gcc 15.2.0 (Rev8, Built by MSYS2 project)
+
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libshaderc --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper
+
+  libavutil      60.  8.100 / 60.  8.100
+
+  libavcodec     62. 11.100 / 62. 11.100
+
+  libavformat    62.  3.100 / 62.  3.100
+
+  libavdevice    62.  1.100 / 62.  1.100
+
+  libavfilter    11.  4.100 / 11.  4.100
+
+  libswscale      9.  1.100 /  9.  1.100
+
+  libswresample   6.  1.100 /  6.  1.100
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 00000193f1b66040] Format mov,mp4,m4a,3gp,3g2,mj2 detected only with low score of 1, misdetection possible!
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 00000193f1b66040] moov atom not found
+
+[in#0 @ 00000193f1b65dc0] Error opening input: Invalid data found when processing input
+
+Error opening input file D:\Fengniao\feishudownload\video-text-service\temp\a4b056ab1f91407a9bb40f7949ebd4aa.mp4.
+
+Error opening input files: Invalid data found when processing input
+
+
+[2026-01-29 17:00:43] INFO [video-text-service:104] - 清理临时文件: D:\Fengniao\feishudownload\video-text-service\temp\a4b056ab1f91407a9bb40f7949ebd4aa.mp4
+[2026-01-29 17:00:43] ERROR [video-text-service:155] - Error processing item: ffmpeg error (see stderr output for detail)
+[2026-01-29 17:00:43] INFO [video-text-service:30] - Saved result to output_results.csv
+[2026-01-29 17:00:43] INFO [video-text-service:110] - Processing Video (Row 8): https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:00:43] INFO [video-text-service:29] - 开始下载视频: https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:00:49] INFO [video-text-service:57] - 视频下载完成: D:\Fengniao\feishudownload\video-text-service\temp\ac7add677f364d6489b5b66633cf5c2a.mp4
+[2026-01-29 17:00:49] INFO [video-text-service:75] - 开始转换视频为 mp3: D:\Fengniao\feishudownload\video-text-service\temp\ac7add677f364d6489b5b66633cf5c2a.mp4
+[2026-01-29 17:00:49] ERROR [video-text-service:92] - ffmpeg 转换失败: ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers
+
+  built with gcc 15.2.0 (Rev8, Built by MSYS2 project)
+
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libshaderc --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper
+
+  libavutil      60.  8.100 / 60.  8.100
+
+  libavcodec     62. 11.100 / 62. 11.100
+
+  libavformat    62.  3.100 / 62.  3.100
+
+  libavdevice    62.  1.100 / 62.  1.100
+
+  libavfilter    11.  4.100 / 11.  4.100
+
+  libswscale      9.  1.100 /  9.  1.100
+
+  libswresample   6.  1.100 /  6.  1.100
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 000001315aa76040] Format mov,mp4,m4a,3gp,3g2,mj2 detected only with low score of 1, misdetection possible!
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 000001315aa76040] moov atom not found
+
+[in#0 @ 000001315aa75dc0] Error opening input: Invalid data found when processing input
+
+Error opening input file D:\Fengniao\feishudownload\video-text-service\temp\ac7add677f364d6489b5b66633cf5c2a.mp4.
+
+Error opening input files: Invalid data found when processing input
+
+
+[2026-01-29 17:00:49] INFO [video-text-service:104] - 清理临时文件: D:\Fengniao\feishudownload\video-text-service\temp\ac7add677f364d6489b5b66633cf5c2a.mp4
+[2026-01-29 17:00:49] ERROR [video-text-service:155] - Error processing item: ffmpeg error (see stderr output for detail)
+[2026-01-29 17:00:49] INFO [video-text-service:30] - Saved result to output_results.csv
+[2026-01-29 17:00:49] INFO [video-text-service:110] - Processing Video (Row 9): https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:00:49] INFO [video-text-service:29] - 开始下载视频: https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:00:55] INFO [video-text-service:57] - 视频下载完成: D:\Fengniao\feishudownload\video-text-service\temp\72927526a28e44d2a9f6e406abcb54d1.mp4
+[2026-01-29 17:00:55] INFO [video-text-service:75] - 开始转换视频为 mp3: D:\Fengniao\feishudownload\video-text-service\temp\72927526a28e44d2a9f6e406abcb54d1.mp4
+[2026-01-29 17:00:55] ERROR [video-text-service:92] - ffmpeg 转换失败: ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers
+
+  built with gcc 15.2.0 (Rev8, Built by MSYS2 project)
+
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libshaderc --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper
+
+  libavutil      60.  8.100 / 60.  8.100
+
+  libavcodec     62. 11.100 / 62. 11.100
+
+  libavformat    62.  3.100 / 62.  3.100
+
+  libavdevice    62.  1.100 / 62.  1.100
+
+  libavfilter    11.  4.100 / 11.  4.100
+
+  libswscale      9.  1.100 /  9.  1.100
+
+  libswresample   6.  1.100 /  6.  1.100
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 000002188f836040] Format mov,mp4,m4a,3gp,3g2,mj2 detected only with low score of 1, misdetection possible!
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 000002188f836040] moov atom not found
+
+[in#0 @ 000002188f835dc0] Error opening input: Invalid data found when processing input
+
+Error opening input file D:\Fengniao\feishudownload\video-text-service\temp\72927526a28e44d2a9f6e406abcb54d1.mp4.
+
+Error opening input files: Invalid data found when processing input
+
+
+[2026-01-29 17:00:55] INFO [video-text-service:104] - 清理临时文件: D:\Fengniao\feishudownload\video-text-service\temp\72927526a28e44d2a9f6e406abcb54d1.mp4
+[2026-01-29 17:00:55] ERROR [video-text-service:155] - Error processing item: ffmpeg error (see stderr output for detail)
+[2026-01-29 17:00:55] INFO [video-text-service:30] - Saved result to output_results.csv
+[2026-01-29 17:00:55] INFO [video-text-service:110] - Processing Video (Row 10): https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:00:55] INFO [video-text-service:29] - 开始下载视频: https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:01:01] INFO [video-text-service:57] - 视频下载完成: D:\Fengniao\feishudownload\video-text-service\temp\5484c3091da7415c8d1253cc3a7a9b54.mp4
+[2026-01-29 17:01:01] INFO [video-text-service:75] - 开始转换视频为 mp3: D:\Fengniao\feishudownload\video-text-service\temp\5484c3091da7415c8d1253cc3a7a9b54.mp4
+[2026-01-29 17:01:01] ERROR [video-text-service:92] - ffmpeg 转换失败: ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers
+
+  built with gcc 15.2.0 (Rev8, Built by MSYS2 project)
+
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libshaderc --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper
+
+  libavutil      60.  8.100 / 60.  8.100
+
+  libavcodec     62. 11.100 / 62. 11.100
+
+  libavformat    62.  3.100 / 62.  3.100
+
+  libavdevice    62.  1.100 / 62.  1.100
+
+  libavfilter    11.  4.100 / 11.  4.100
+
+  libswscale      9.  1.100 /  9.  1.100
+
+  libswresample   6.  1.100 /  6.  1.100
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 000001b8553c6040] Format mov,mp4,m4a,3gp,3g2,mj2 detected only with low score of 1, misdetection possible!
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 000001b8553c6040] moov atom not found
+
+[in#0 @ 000001b8553c5dc0] Error opening input: Invalid data found when processing input
+
+Error opening input file D:\Fengniao\feishudownload\video-text-service\temp\5484c3091da7415c8d1253cc3a7a9b54.mp4.
+
+Error opening input files: Invalid data found when processing input
+
+
+[2026-01-29 17:01:01] INFO [video-text-service:104] - 清理临时文件: D:\Fengniao\feishudownload\video-text-service\temp\5484c3091da7415c8d1253cc3a7a9b54.mp4
+[2026-01-29 17:01:01] ERROR [video-text-service:155] - Error processing item: ffmpeg error (see stderr output for detail)
+[2026-01-29 17:01:01] INFO [video-text-service:30] - Saved result to output_results.csv
+[2026-01-29 17:01:01] INFO [video-text-service:110] - Processing Video (Row 11): https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:01:01] INFO [video-text-service:29] - 开始下载视频: https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:01:10] INFO [video-text-service:57] - 视频下载完成: D:\Fengniao\feishudownload\video-text-service\temp\78fb6bc9355b41999e65f389eb484aed.mp4
+[2026-01-29 17:01:10] INFO [video-text-service:75] - 开始转换视频为 mp3: D:\Fengniao\feishudownload\video-text-service\temp\78fb6bc9355b41999e65f389eb484aed.mp4
+[2026-01-29 17:01:10] ERROR [video-text-service:92] - ffmpeg 转换失败: ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers
+
+  built with gcc 15.2.0 (Rev8, Built by MSYS2 project)
+
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libshaderc --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper
+
+  libavutil      60.  8.100 / 60.  8.100
+
+  libavcodec     62. 11.100 / 62. 11.100
+
+  libavformat    62.  3.100 / 62.  3.100
+
+  libavdevice    62.  1.100 / 62.  1.100
+
+  libavfilter    11.  4.100 / 11.  4.100
+
+  libswscale      9.  1.100 /  9.  1.100
+
+  libswresample   6.  1.100 /  6.  1.100
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 000001dca04d6040] Format mov,mp4,m4a,3gp,3g2,mj2 detected only with low score of 1, misdetection possible!
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 000001dca04d6040] moov atom not found
+
+[in#0 @ 000001dca04d5dc0] Error opening input: Invalid data found when processing input
+
+Error opening input file D:\Fengniao\feishudownload\video-text-service\temp\78fb6bc9355b41999e65f389eb484aed.mp4.
+
+Error opening input files: Invalid data found when processing input
+
+
+[2026-01-29 17:01:10] INFO [video-text-service:104] - 清理临时文件: D:\Fengniao\feishudownload\video-text-service\temp\78fb6bc9355b41999e65f389eb484aed.mp4
+[2026-01-29 17:01:10] ERROR [video-text-service:155] - Error processing item: ffmpeg error (see stderr output for detail)
+[2026-01-29 17:01:10] INFO [video-text-service:30] - Saved result to output_results.csv
+[2026-01-29 17:01:10] INFO [video-text-service:110] - Processing Video (Row 12): https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:01:10] INFO [video-text-service:29] - 开始下载视频: https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:01:18] INFO [video-text-service:57] - 视频下载完成: D:\Fengniao\feishudownload\video-text-service\temp\25bc6326822746d9a4d0455d7a1e3b13.mp4
+[2026-01-29 17:01:18] INFO [video-text-service:75] - 开始转换视频为 mp3: D:\Fengniao\feishudownload\video-text-service\temp\25bc6326822746d9a4d0455d7a1e3b13.mp4
+[2026-01-29 17:01:18] ERROR [video-text-service:92] - ffmpeg 转换失败: ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers
+
+  built with gcc 15.2.0 (Rev8, Built by MSYS2 project)
+
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libshaderc --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper
+
+  libavutil      60.  8.100 / 60.  8.100
+
+  libavcodec     62. 11.100 / 62. 11.100
+
+  libavformat    62.  3.100 / 62.  3.100
+
+  libavdevice    62.  1.100 / 62.  1.100
+
+  libavfilter    11.  4.100 / 11.  4.100
+
+  libswscale      9.  1.100 /  9.  1.100
+
+  libswresample   6.  1.100 /  6.  1.100
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0000017cbd096040] Format mov,mp4,m4a,3gp,3g2,mj2 detected only with low score of 1, misdetection possible!
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0000017cbd096040] moov atom not found
+
+[in#0 @ 0000017cbd095dc0] Error opening input: Invalid data found when processing input
+
+Error opening input file D:\Fengniao\feishudownload\video-text-service\temp\25bc6326822746d9a4d0455d7a1e3b13.mp4.
+
+Error opening input files: Invalid data found when processing input
+
+
+[2026-01-29 17:01:18] INFO [video-text-service:104] - 清理临时文件: D:\Fengniao\feishudownload\video-text-service\temp\25bc6326822746d9a4d0455d7a1e3b13.mp4
+[2026-01-29 17:01:18] ERROR [video-text-service:155] - Error processing item: ffmpeg error (see stderr output for detail)
+[2026-01-29 17:01:18] INFO [video-text-service:30] - Saved result to output_results.csv
+[2026-01-29 17:01:18] INFO [video-text-service:110] - Processing Video (Row 13): https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:01:18] INFO [video-text-service:29] - 开始下载视频: https://v.douyin.com/0CdXkbly4Yg/
+[2026-01-29 17:01:27] INFO [video-text-service:57] - 视频下载完成: D:\Fengniao\feishudownload\video-text-service\temp\21d9fae05e284b63a991e8c29cc4db3d.mp4
+[2026-01-29 17:01:27] INFO [video-text-service:75] - 开始转换视频为 mp3: D:\Fengniao\feishudownload\video-text-service\temp\21d9fae05e284b63a991e8c29cc4db3d.mp4
+[2026-01-29 17:01:27] ERROR [video-text-service:92] - ffmpeg 转换失败: ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers
+
+  built with gcc 15.2.0 (Rev8, Built by MSYS2 project)
+
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libshaderc --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper
+
+  libavutil      60.  8.100 / 60.  8.100
+
+  libavcodec     62. 11.100 / 62. 11.100
+
+  libavformat    62.  3.100 / 62.  3.100
+
+  libavdevice    62.  1.100 / 62.  1.100
+
+  libavfilter    11.  4.100 / 11.  4.100
+
+  libswscale      9.  1.100 /  9.  1.100
+
+  libswresample   6.  1.100 /  6.  1.100
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0000017aa1916040] Format mov,mp4,m4a,3gp,3g2,mj2 detected only with low score of 1, misdetection possible!
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0000017aa1916040] moov atom not found
+
+[in#0 @ 0000017aa1915dc0] Error opening input: Invalid data found when processing input
+
+Error opening input file D:\Fengniao\feishudownload\video-text-service\temp\21d9fae05e284b63a991e8c29cc4db3d.mp4.
+
+Error opening input files: Invalid data found when processing input
+
+
+[2026-01-29 17:01:27] INFO [video-text-service:104] - 清理临时文件: D:\Fengniao\feishudownload\video-text-service\temp\21d9fae05e284b63a991e8c29cc4db3d.mp4
+[2026-01-29 17:01:27] ERROR [video-text-service:155] - Error processing item: ffmpeg error (see stderr output for detail)
+[2026-01-29 17:01:27] INFO [video-text-service:30] - Saved result to output_results.csv
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 13: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 14: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 15: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 16: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 17: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 18: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 19: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 20: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 21: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 22: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 23: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 24: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 25: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 26: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 27: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 28: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 29: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 30: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 31: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 32: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 33: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 34: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 35: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 36: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 37: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 38: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 39: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 40: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 41: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 42: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 43: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 44: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 45: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 46: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 47: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 48: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 49: [None, None]...
+[2026-01-29 17:01:27] WARNING [video-text-service:239] - Could not extract URL from row 50: [None, None]...

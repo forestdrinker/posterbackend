@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+python-dotenv
+pydantic
+pydantic-settings
+cozepy
+requests
+urllib3
+aiohttp>=3.9.0
+openpyxl>=3.1.0

@@ -1,0 +1,3 @@
+﻿[2026-01-29 16:55:49] INFO [video-text-service:158] - Starting Client Runner (Local Save Mode)...
+[2026-01-29 16:55:49] INFO [video-text-service:55] - Calling Coze Workflow: 7600609546826219570
+[2026-01-29 16:55:51] ERROR [video-text-service:169] - No data received from Coze.

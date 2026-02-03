@@ -18,11 +18,6 @@ class ConfigManager:
         Args:
             config_file: 配置文件路径
         """
-        # Resolve config file path relative to this script's directory if it's a relative path
-        if not os.path.isabs(config_file):
-            base_dir = os.path.dirname(os.path.abspath(__file__))
-            config_file = os.path.join(base_dir, config_file)
-            
         self.config_file = config_file
         self.config = self.load_config()
     

@@ -1,0 +1,6 @@
+﻿[2026-01-29 16:59:05] INFO [video-text-service:172] - Starting Client Runner (Local Save Mode)...
+[2026-01-29 16:59:05] INFO [video-text-service:55] - Calling Coze Workflow: 7600609546826219570
+[2026-01-29 16:59:08] INFO [video-text-service:186] - Received raw data from Coze.
+DEBUG RAW DATA TYPE: <class 'dict'>
+DEBUG RAW DATA CONTENT: {'table_data': '[[[{"cellPosition":null,"link":"https://v.douyin.com/0CdXkbly4Yg/","text":"https://v.douyin.com/0CdXkbly4Yg/","type":"url"}],"无","文案内容","质检通过",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],[[{"cellPosition":null,"link":"https://v.douyin.com/0CdXkbly4Yg/","text":"https://v.douyin.com/0CdXkbly4Yg/","type":"url"}],"无","文案内容","质检通过",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],[[{"cellPosition":null,"link":"https:
+[2026-01-29 16:59:08] WARNING [video-text-service:211] - No rows found in parsed data. Type: <class 'dict'>

@@ -1,0 +1,4 @@
+﻿[2026-01-29 16:52:06] INFO [video-text-service:152] - Starting Client Runner (Local Save Mode)...
+[2026-01-29 16:52:06] INFO [video-text-service:49] - Calling Coze Workflow: 7600609546826219570
+[2026-01-29 16:52:08] ERROR [video-text-service:56] - Coze API Error: {'debug_url': 'https://www.coze.cn/work_flow?execute_id=7600703686109790248&space_id=7406536185000116259&workflow_id=7600609546826219570&execute_mode=2', 'code': 4000, 'msg': 'Missing required parameters. Please review the API documentation and ensure all mandatory fields are included in your request.', 'detail': {'logid': '20260129165211C41E708F270DCA7E2B11'}}
+[2026-01-29 16:52:08] ERROR [video-text-service:163] - No data received from Coze.
